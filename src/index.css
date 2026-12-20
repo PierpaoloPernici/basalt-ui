@@ -1,0 +1,64 @@
+@import "./design-system/tokens/tokens.css";
+@import "tailwindcss";
+
+@theme {
+  /* Mineral scale */
+  --color-basalt-950: #090b0d;
+  --color-basalt-900: #0c0f12;
+  --color-basalt-850: #0e1114;
+  --color-basalt-800: #12161a;
+  --color-basalt-750: #151a1f;
+  --color-basalt-700: #1e252b;
+  --color-basalt-650: #2a333c;
+  --color-basalt-600: #28313a;
+  --color-basalt-500: #56616c;
+  --color-basalt-400: #7e8993;
+  --color-basalt-300: #9aa4ad;
+  --color-basalt-200: #a7b0b8;
+  --color-basalt-100: #e9ecee;
+
+  /* Ember & volcanic accent */
+  --color-accent: #ff7a3d;
+  --color-ember: #f2662b;
+  --color-ember-hot: #ffb547;
+  --color-ember-glow: #ffc566;
+  --color-ember-deep: #b8401a;
+  --color-on-accent: #0e1114;
+
+  /* Mineral semantics */
+  --color-olivine: #a3b84b;
+  --color-sulfur: #e9c341;
+  --color-garnet: #d93a5b;
+  --color-glass: #6e9cc9;
+
+  /* Expert tiers */
+  --color-tier-vram: #c2cad0;
+  --color-tier-peer: #9a86e0;
+  --color-tier-cpu: #5e6a75;
+
+  /* Semantic surfaces & lines */
+  --color-bg: #090b0d;
+  --color-bg-site: #0e1114;
+  --color-surface: #0c0f12;
+  --color-surface-elevated: #12161a;
+  --color-panel: #151a1f;
+  --color-raised: #1e252b;
+  --color-line-soft: #14191e;
+  --color-line: #1a2026;
+  --color-line-strong: #28313a;
+
+  /* Semantic text */
+  --color-fg: #e9ecee;
+  --color-fg-2: #a7b0b8;
+  --color-fg-3: #7e8993;
+
+  /* Typography */
+  --font-sans: "Geist Variable", "Geist", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+}
