@@ -21,6 +21,15 @@ Basalt UI pairs cold mineral surfaces (`#090B0D`–`#1E252B`) with restrained vo
 - **Tabular mono telemetry:** Use Geist Mono (`--font-mono`) for figures, throughput readouts, code, and dense metrics; Geist (`--font-sans`) for UI and prose.
 - **Tokens first:** Always reference semantic CSS variables (`var(--bg)`, `var(--panel)`, `var(--fg)`, `var(--fg-2)`, `var(--fg-3)`, `var(--line)`, `var(--line-strong)`, `var(--radius-md)`) rather than hardcoded hex values.
 
+## Brand Naming & Tone of Voice
+
+- **Capitalization (strict):**
+  - Always write **`Basalt`** with a capital **B** in wordmarks, headings, footers, and prose — never `basalt` or `BASALT`. Use lowercase only in URLs (`basaltllm.com`), repo paths (`jesdga95/basalt`), CLI commands, or CSS tokens (`--basalt-950`).
+  - Always write **`Salty`** with a capital **S** in UI copy and captions — never `salty` or `SALTY` (lowercase only in filenames like `salty.png`).
+- **Voice (from `basaltllm.com`):** Calm, concise, matter-of-fact engineering confidence. Prefer short, declarative, hardware-grounded statements (*"A fast local inference engine for NVIDIA Blackwell GPUs, compatible with the OpenAI and Anthropic APIs."*, *"Sparse or dense, same engine."*, *"Basalt, for everyone"*).
+- **No hype or clutter:** Avoid marketing buzzwords (*"revolutionary"*, *"game-changing"*, *"blazingly fast"*), exclamation marks, and emojis. Let exact numbers, GPUs (`RTX 5090`, `RTX 5060 Ti`), quant formats (`NVFP4`, `MXFP4`), and version/commit SHAs speak for themselves.
+- **Salty flavor:** Dry, subtle mineral/volcanic wit is reserved exclusively for `Salty` share cards (e.g., *"Conjures a token from every hexagon of basalt."*).
+
 ## Core Tokens
 
 ### Surfaces & Ink

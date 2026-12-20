@@ -62,3 +62,7 @@ Always run `npm run typecheck && npm run build` before finishing a task. If you 
    - Do not modify or commit generated output (`dist/`) or `node_modules/`.
    - Keep `src/design-system/` free of imports from `src/showcase/`.
    - Keep `README.md`, `AGENTS.md`, and `public/llms.txt` concise and accurate when project structure, commands, public tokens, or components change.
+
+6. **Brand naming & tone of voice:**
+   - Always capitalize **`Basalt`** and **`Salty`** in UI copy, wordmarks, headings, and docs (lowercase only in URLs, repo paths, filenames, CLI commands, and CSS tokens).
+   - Keep copy calm, concise, and matter-of-fact (no marketing hype, exclamation marks, or emojis).
