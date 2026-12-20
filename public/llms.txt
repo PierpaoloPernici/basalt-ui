@@ -85,3 +85,24 @@ Basalt UI pairs cold mineral surfaces (`#090B0D`–`#1E252B`) with restrained vo
 - **Font separation:** Keep model names, prose, labels, and footnotes in `Geist` (`--font-sans`). Reserve `Geist Mono` (`--font-mono`) for numbers, SHAs, code, `11px` uppercase eyebrows/table headers, and badges.
 - **Restraint:** No neon glows, colored drop-shadows, or heavy gradients on cards or rows; build hierarchy with `1px` hairlines (`--line`, `--line-strong`) and quiet surface steps (`--bg` → `--surface` → `--panel` → `--raised`).
 - **Product attribution:** Never display `basalt-ui` or `pierpaolopernici.github.io` in generated Basalt UIs, charts, or reports — those URLs belong only to this design system documentation. Use `basaltllm.com` and `github.com/jesdga95/basalt` for Basalt product branding.
+
+## Graphic & Share Card Archetypes
+
+Use these three approved Basalt visual templates as composition references (multimodal agents can fetch the reference images directly):
+
+1. **Editorial Contour Benchmark Card** ([reference image](https://pierpaolopernici.github.io/basalt-ui/brand/examples/benchmark-contour.jpg)):
+   - Asymmetric 2-zone layout on `#090B0D` with subtle fine mineral grain; topographical `ContourBackdrop` concentrated on the right half (dark slate contours with a single glowing volcanic ember ridge `#B8401A` → `#F2662B` → `#FFC566`), leaving the left side clean for typography.
+   - Top-left: `BasaltMark` (6 dark outer hexes + 1 ember center hex) + bold `Basalt` wordmark.
+   - Header: model name + quant in crisp `#E9ECEE` `Geist` Semibold, GPU subtitle directly below in `--fg-3`.
+   - Metrics: borderless 2-column list (no outer box, no vertical lines, no orange pills) — left label in `--fg-2` `Geist`, right-aligned bold `#E9ECEE` tabular `Geist Mono` figure + muted `--fg-3` `tok/s`.
+   - Footer: thin `1px` horizontal hairline above mono metadata (`date · version · sha` on left, `basaltllm.com` on right).
+
+2. **Minimal Announcement / Teaser Slide** ([reference image](https://pierpaolopernici.github.io/basalt-ui/brand/examples/announcement-minimal.jpg)):
+   - Centered sentence-case `Geist` Bold headline in `#E9ECEE` (tight negative tracking) with a single smaller subtitle in `--accent` (`#FF7A3D`) directly beneath.
+   - Deep `#090B0D` canvas with very soft, heavily blurred, low-opacity mineral + dim ember ambient orbs; zero boxes, zero extra chrome.
+
+3. **Salty Mascot Share Card** ([reference image](https://pierpaolopernici.github.io/basalt-ui/brand/examples/share-card-salty.jpg)):
+   - Left ~55% data column on dark mineral ground; right ~45% `SaltyMascot` themed illustration over subtle radial ember rays; compact dark uppercase mono badge in top-right (e.g., `HEX CONJURER`).
+   - Header: GPU (`--fg-2`), bold model name (`#E9ECEE`), date (`--fg-3`), separated from metrics by a thin horizontal ember-to-transparent gradient rule with a small spark at the left origin.
+   - Metric rows: separated by subtle `1px` dashed/dotted hairlines; left = `32×32` `--panel` rounded icon tile (`--radius-sm`) with ember/amber line icon + `#E9ECEE` `Geist` label; right = bold `#E9ECEE` tabular `Geist Mono` value + muted `--fg-3` `tok/s`.
+   - Footer: quiet flavor quote in `--fg-3`, then bottom row with `BasaltMark` + `Basalt` + mono `version · sha` on left and `basaltllm.com` on right.

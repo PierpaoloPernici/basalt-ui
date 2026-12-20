@@ -31,6 +31,41 @@ const logoUsageCode = `import { BasaltLogo, BasaltMark, SaltyMascot } from "./de
 <SaltyMascot variant="avatar" size={96} />
 <SaltyMascot variant="overcharge" />`;
 
+interface ReferenceExample {
+  id: string;
+  title: string;
+  badge: string;
+  src: string;
+  description: string;
+}
+
+const referenceExamples: ReferenceExample[] = [
+  {
+    id: "benchmark-contour",
+    title: "Editorial Contour Benchmark",
+    badge: "Benchmark",
+    src: `${import.meta.env.BASE_URL}brand/examples/benchmark-contour.jpg`,
+    description:
+      "Asymmetric contour terrain backdrop with a single ember ridge, borderless mono metrics, and quiet hairline footer.",
+  },
+  {
+    id: "announcement-minimal",
+    title: "Minimal Announcement Slide",
+    badge: "Teaser",
+    src: `${import.meta.env.BASE_URL}brand/examples/announcement-minimal.jpg`,
+    description:
+      "Centered sentence-case Geist Bold headline, restrained ember subtitle, and soft blurred ambient mineral ground.",
+  },
+  {
+    id: "share-card-salty",
+    title: "Salty Mascot Share Card",
+    badge: "Share Card",
+    src: `${import.meta.env.BASE_URL}brand/examples/share-card-salty.jpg`,
+    description:
+      "Split data + Salty illustration layout with icon tiles, dotted hairlines, ember divider rule, and compact top-right badge.",
+  },
+];
+
 export function BrandSection() {
   const [previewCard, setPreviewCard] = useState<SaltyArtwork | null>(null);
 
@@ -369,6 +404,52 @@ export function BrandSection() {
             </div>
           )}
         </Modal>
+      </section>
+
+      {/* Approved Visual Archetypes */}
+      <section className="flex flex-col gap-5">
+        <div className="flex flex-col gap-1">
+          <span className="font-mono text-[11px] font-medium uppercase tracking-[0.1em] text-[var(--fg-3)]">
+            Reference Compositions
+          </span>
+          <h3 className="m-0 text-[22px] font-semibold tracking-[-0.025em] text-[var(--fg)]">
+            Approved Visual Examples
+          </h3>
+          <p className="m-0 text-[14px] text-[var(--fg-2)] max-w-[68ch]">
+            Canonical graphic archetypes documented in{" "}
+            <code className="font-mono text-[12.5px] text-[var(--accent)]">
+              llms.txt
+            </code>{" "}
+            to guide generated benchmark cards, slides, and share artwork.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {referenceExamples.map((ex) => (
+            <Card key={ex.id} variant="panel" className="overflow-hidden flex flex-col">
+              <div className="aspect-[16/9] w-full overflow-hidden bg-[var(--bg)] border-b border-[var(--line)]">
+                <img
+                  src={ex.src}
+                  alt={ex.title}
+                  className="w-full h-full object-cover block"
+                />
+              </div>
+              <CardContent className="p-4 flex flex-col gap-2">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-[14px] font-medium text-[var(--fg)]">
+                    {ex.title}
+                  </span>
+                  <Badge variant="neutral" size="sm">
+                    {ex.badge}
+                  </Badge>
+                </div>
+                <p className="m-0 text-[12.5px] text-[var(--fg-3)] leading-snug">
+                  {ex.description}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
       </section>
     </div>
   );
