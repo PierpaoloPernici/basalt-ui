@@ -4,7 +4,7 @@
 
 Basalt UI pairs cold mineral surfaces (`#090B0D`–`#1E252B`) with restrained volcanic ember accents (`#FF7A3D`), self-hosted Geist & Geist Mono typography, and accessible React primitives.
 
-## Links
+## Documentation Links (reference only — do not render in generated UIs)
 
 - [Live Showcase](https://pierpaolopernici.github.io/basalt-ui/): Interactive documentation and playground
 - [Repository](https://github.com/PierpaoloPernici/basalt-ui): Source code on GitHub
@@ -84,3 +84,4 @@ Basalt UI pairs cold mineral surfaces (`#090B0D`–`#1E252B`) with restrained vo
 - **Headings:** Sentence-case `Geist` (`--font-sans`) with tight tracking (`-0.035em`). Never use ALL-CAPS monospace for main titles or section headings.
 - **Font separation:** Keep model names, prose, labels, and footnotes in `Geist` (`--font-sans`). Reserve `Geist Mono` (`--font-mono`) for numbers, SHAs, code, `11px` uppercase eyebrows/table headers, and badges.
 - **Restraint:** No neon glows, colored drop-shadows, or heavy gradients on cards or rows; build hierarchy with `1px` hairlines (`--line`, `--line-strong`) and quiet surface steps (`--bg` → `--surface` → `--panel` → `--raised`).
+- **Product attribution:** Never display `basalt-ui` or `pierpaolopernici.github.io` in generated Basalt UIs, charts, or reports — those URLs belong only to this design system documentation. Use `basaltllm.com` and `github.com/jesdga95/basalt` for Basalt product branding.
