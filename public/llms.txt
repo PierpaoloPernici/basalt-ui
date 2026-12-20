@@ -1,0 +1,64 @@
+# Basalt UI
+
+> Dark-first design system and React 19 + TypeScript + Tailwind CSS v4 component library for Basalt, grounded in the visual language of basaltllm.com and jesdga95/basalt.
+
+Basalt UI pairs cold mineral surfaces (`#090B0D`–`#1E252B`) with restrained volcanic ember accents (`#FF7A3D`), self-hosted Geist & Geist Mono typography, and accessible React primitives.
+
+## Links
+
+- [Live Showcase](https://pierpaolopernici.github.io/basalt-ui/): Interactive documentation and playground
+- [Repository](https://github.com/PierpaoloPernici/basalt-ui): Source code on GitHub
+- [Agent Instructions (AGENTS.md)](https://github.com/PierpaoloPernici/basalt-ui/blob/main/AGENTS.md): Conventions and commands for coding agents
+- [README](https://github.com/PierpaoloPernici/basalt-ui/blob/main/README.md): Project overview and setup
+- [Canonical CSS Tokens](https://github.com/PierpaoloPernici/basalt-ui/blob/main/src/design-system/tokens/tokens.css): `:root` CSS custom properties
+- [Typed TS Tokens](https://github.com/PierpaoloPernici/basalt-ui/blob/main/src/design-system/tokens/tokens.ts): Token metadata and palettes
+- [Library Entry Point](https://github.com/PierpaoloPernici/basalt-ui/blob/main/src/design-system/index.ts): Public exports
+
+## Design Principles
+
+- **Dark-only mineral surfaces (`color-scheme: dark`):** Use `--bg` (`#090B0D`), `--surface` (`#0C0F12`), `--surface-elevated` (`#12161A`), `--panel` (`#151A1F`), and `--raised` (`#1E252B`).
+- **Restrained volcanic ember:** Reserve `--accent` (`#FF7A3D`) for primary actions, active states, focus rings, and key throughput metrics. Pair solid accent fills with `--on-accent` (`#0E1114`).
+- **Tabular mono telemetry:** Use Geist Mono (`--font-mono`) for figures, throughput readouts, code, and dense metrics; Geist (`--font-sans`) for UI and prose.
+- **Tokens first:** Always reference semantic CSS variables (`var(--bg)`, `var(--panel)`, `var(--fg)`, `var(--fg-2)`, `var(--fg-3)`, `var(--line)`, `var(--line-strong)`, `var(--radius-md)`) rather than hardcoded hex values.
+
+## Core Tokens
+
+### Surfaces & Ink
+- `--bg` / `--basalt-950`: `#090B0D` (deep console ground)
+- `--surface` / `--basalt-900`: `#0C0F12` (surface, inputs)
+- `--bg-site` / `--basalt-850`: `#0E1114` (site ground)
+- `--surface-elevated` / `--basalt-800`: `#12161A` (popovers, menus)
+- `--panel` / `--basalt-750`: `#151A1F` (cards, panels, modals)
+- `--raised` / `--basalt-700`: `#1E252B` (raised controls, tooltips)
+- `--line-soft`: `#14191E`, `--line`: `#1A2026`, `--line-strong`: `#28313A`
+- `--fg`: `#E9ECEE`, `--fg-2`: `#A7B0B8`, `--fg-3`: `#7E8993`
+
+### Accents, Semantics & Tiers
+- Ember: `--accent` `#FF7A3D`, `--ember` `#F2662B`, `--ember-hot` `#FFB547`, `--ember-glow` `#FFC566`, `--ember-deep` `#B8401A`, `--on-accent` `#0E1114`
+- Semantic: `--ok` / `--olivine` `#A3B84B`, `--warn` / `--sulfur` `#E9C341`, `--err` / `--garnet` `#D93A5B`, `--info` / `--glass` `#6E9CC9`
+- Expert tiers: `--tier-vram` `#C2CAD0`, `--tier-peer` `#9A86E0`, `--tier-cpu` `#5E6A75`
+
+### Radii & Typography
+- Radii: `--radius-xs` `4px`, `--radius-sm` `6px`, `--radius-md` `8px`, `--radius-lg` `10px`, `--radius-full` `9999px`
+- Fonts: `--font-sans` (`Geist Variable`), `--font-mono` (`Geist Mono Variable`)
+
+## Public API (`src/design-system/index.ts`)
+
+### Components
+- `Button`: variants `primary | secondary | neutral | ghost | danger`, sizes `sm | md | lg`, `loading`, `leftIcon`, `rightIcon`
+- `Input`: sizes `sm | md | lg`
+- `Select`: typed `SelectOption` dropdown
+- `Badge`: sizes `sm | md`, semantic & ember variants, optional status dot
+- `Card`: variants `surface | panel | interactive` + `CardHeader`, `CardEyebrow`, `CardTitle`, `CardDescription`, `CardContent`, `CardFooter`
+- `Tabs`: variants `underline | segmented` + `TabsList`, `TabsTrigger`, `TabsContent`
+- `Modal`: sizes `sm | md | lg`
+- `Tooltip`: placements `top | bottom | left | right`
+- `Table`: `TableHeader`, `TableBody`, `TableRow`, `TableHead`, `TableCell`
+
+### Brand Marks & Motifs
+- `BasaltMark`: 7-hexagon emblem with volcanic ember gradient
+- `BasaltLogo`: variants `lockup | wordmark | mark`, sizes `sm | md | lg | xl`
+- `SaltyMascot`: mascot avatar and share-card artworks (`saltyArtworks`, `brandAssets`)
+- `ContourBackdrop`: topographical thermal contour lines
+- `HexGridPattern`: hexagonal MoE expert routing backdrop
+- `cn`: `clsx` + `tailwind-merge` className utility
