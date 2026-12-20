@@ -56,9 +56,31 @@ Basalt UI pairs cold mineral surfaces (`#090B0D`–`#1E252B`) with restrained vo
 - `Table`: `TableHeader`, `TableBody`, `TableRow`, `TableHead`, `TableCell`
 
 ### Brand Marks & Motifs
-- `BasaltMark`: 7-hexagon emblem with volcanic ember gradient
+- `BasaltMark`: 7-hexagon emblem — **6 outer hexagons in dark mineral slate** (`#222A31`, `#2C353E`, `#3A4550`) + **ONLY the single center hexagon in volcanic ember gradient** (`#FFC566` → `#F2662B` → `#C9461C`); never color all 7 hexagons orange.
 - `BasaltLogo`: variants `lockup | wordmark | mark`, sizes `sm | md | lg | xl`
 - `SaltyMascot`: mascot avatar and share-card artworks (`saltyArtworks`, `brandAssets`)
 - `ContourBackdrop`: topographical thermal contour lines
 - `HexGridPattern`: hexagonal MoE expert routing backdrop
 - `cn`: `clsx` + `tailwind-merge` className utility
+
+## Tables & Benchmark Reports
+
+- **Hairline-only layout (`Table` component):** No outer rounded box and no vertical column borders; use horizontal `1px` `--line` (`#1A2026`) hairlines only (plus bottom hairline on the last row).
+- **Alignment:** Left-align text columns (e.g., model names); right-align all numeric columns with `--font-mono`, `tabular-nums`, and `whitespace-nowrap`. Never center numbers.
+- **Headers & units:** `11px` mono uppercase, `0.08em` tracking, `--fg-3` (`#7E8993`). State units once in the column header (e.g., `PROMPT 16K (TOK/S)`); do not repeat units inside every cell.
+- **Peak / winning values:** Highlight with plain `--accent` (`#FF7A3D`) `font-medium` text only. Do NOT wrap numeric values in pill/badge backgrounds, do NOT apply full-row orange/amber background washes, and do NOT add thick left accent stripes on table rows.
+- **Sub-values & ranges:** Render secondary ranges or confidence intervals in smaller `--fg-3` mono, right-aligned directly below the primary figure.
+- **Badges:** Reserve `Badge` pills strictly for discrete status or categorical values (`olivine` = pass/online, `sulfur` = warning/partial, `garnet` = error/fail, `neutral` = version/meta).
+
+## Charts & Horizontal Bars
+
+- **Shape & finish:** Flat fills with crisp `--radius-xs` (`4px`) corners. No pill-shaped bars, no glow/bloom effects.
+- **Primary / highlighted series:** `--accent` (`#FF7A3D`) or `--heat` gradient.
+- **Comparison / baseline series:** Neutral mineral slate (`--basalt-650` `#2A333C` or `--basalt-500` `#56616C`). Do NOT use `--glass` blue for comparison bars (reserve `--glass` for info/loading/prefill status).
+- **Track background:** `--surface` (`#0C0F12`) or `--line-soft` (`#14191E`).
+
+## Typography & Anti-Patterns (Don'ts)
+
+- **Headings:** Sentence-case `Geist` (`--font-sans`) with tight tracking (`-0.035em`). Never use ALL-CAPS monospace for main titles or section headings.
+- **Font separation:** Keep model names, prose, labels, and footnotes in `Geist` (`--font-sans`). Reserve `Geist Mono` (`--font-mono`) for numbers, SHAs, code, `11px` uppercase eyebrows/table headers, and badges.
+- **Restraint:** No neon glows, colored drop-shadows, or heavy gradients on cards or rows; build hierarchy with `1px` hairlines (`--line`, `--line-strong`) and quiet surface steps (`--bg` → `--surface` → `--panel` → `--raised`).
